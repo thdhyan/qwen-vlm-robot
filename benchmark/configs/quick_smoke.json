@@ -1,0 +1,15 @@
+{
+  "name": "quick_smoke",
+  "description": "Minimal smoke test: 1 model, 1 mode, 1 skill_config, 1 repetition",
+  "output_dir": "benchmark_results",
+  "video_source": "clips/skills/rgb_20260410_111210.mp4",
+  "depth_source": null,
+  "repetitions": 1,
+  "models": ["qwen3-4b"],
+  "inference_modes": ["rgb_5f_5hz"],
+  "skill_image_configs": ["no_reference"],
+  "skills_json": "skills/skills.json",
+  "skill_filter": null,
+  "device": "cuda",
+  "max_new_tokens": 32
+}

@@ -1,0 +1,15 @@
+{
+  "name": "full_benchmark",
+  "description": "Full model x mode x skill_config cross-product",
+  "output_dir": "benchmark_results",
+  "video_source": "clips/skills/rgb_20260410_111210.mp4",
+  "depth_source": "clips/skills/depth_20260410_111210.mp4",
+  "repetitions": 3,
+  "models": ["qwen25-72b", "qwen25-7b", "qwen3-8b", "qwen3-4b", "gemma3-27b", "gemma4-e4b", "gemma4-e2b"],
+  "inference_modes": ["rgb_5f_5hz", "rgb_15f_30hz", "rgbd_15f_30hz", "yolo_pose_15f_30hz", "yolo_text_rgb", "yolo_both"],
+  "skill_image_configs": ["no_reference", "ai_generated", "real_single", "real_video"],
+  "skills_json": "skills/skills.json",
+  "skill_filter": null,
+  "device": "cuda",
+  "max_new_tokens": 32
+}

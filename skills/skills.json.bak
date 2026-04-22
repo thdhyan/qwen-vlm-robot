@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "description": "Human motion intent skills for VLM benchmarking",
+  "skills": [
+    {"name": "standing still", "folder": "standing_still", "is_active": true, "reference_image": null, "category": "baseline", "spatial_pair": null},
+    {"name": "stand up", "folder": "stand_up", "is_active": true, "reference_image": "ai_generated/stand_up_ai.jpg", "category": "locomotion", "spatial_pair": null},
+    {"name": "shake hand", "folder": "shake_hand", "is_active": true, "reference_image": "ai_generated/shake_hand_ai.jpg", "category": "arm", "spatial_pair": null},
+    {"name": "face wave", "folder": "face_wave", "is_active": true, "reference_image": "ai_generated/face_wave_ai.jpg", "category": "arm", "spatial_pair": null},
+    {"name": "high wave", "folder": "high_wave", "is_active": true, "reference_image": "ai_generated/high_wave_ai.jpg", "category": "arm", "spatial_pair": null},
+    {"name": "heart", "folder": "heart", "is_active": true, "reference_image": "ai_generated/heart_ai.jpg", "category": "arm", "spatial_pair": null},
+    {"name": "two-hand kiss", "folder": "two_hand_kiss", "is_active": true, "reference_image": "ai_generated/two_hand_kiss_ai.jpg", "category": "arm", "spatial_pair": null},
+    {"name": "left wave", "folder": "left_wave", "is_active": true, "reference_image": "ai_generated/left_wave_ai.jpg", "category": "spatial", "spatial_pair": "right wave"},
+    {"name": "right wave", "folder": "right_wave", "is_active": true, "reference_image": "ai_generated/right_wave_ai.jpg", "category": "spatial", "spatial_pair": "left wave"},
+    {"name": "left flex", "folder": "left_flex", "is_active": true, "reference_image": "ai_generated/left_flex_ai.jpg", "category": "spatial", "spatial_pair": "right flex"},
+    {"name": "right flex", "folder": "right_flex", "is_active": true, "reference_image": "ai_generated/right_flex_ai.jpg", "category": "spatial", "spatial_pair": "left flex"}
+  ]
+}

@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights / large files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+
+# Benchmark results (generated outputs)
+benchmark_results/
+
+# Large input recordings (too big for GitHub)
+benchmark/inputs/*.mp4
+
+# Clips / recorded video
+clips/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+graphify-out/
